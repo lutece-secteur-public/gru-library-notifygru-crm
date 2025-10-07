@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document>
+    <properties>
+        <title>Library notifygru</title>
+    </properties>
+    <body>
+        <section name="Library notifygru crm">
+            <subsection name="Introduction">
+
+Cette librairie permet d'envoyer des notifications GRU aux APIs du plugin CRM.
+
+            </subsection>
+            <subsection name="Configuration">
+            
+           La librairie fournit une classe INotifierServiceProvider, qui doit être injectée comme  "Notifier" dans le NotificationService de la  library-notifygru.
+
+
+Exemple  : 
+```
+
+&lt;bean id="lib-notifygru-crm.crmNotifier" class="r.paris.lutece.plugins.librarynotifygru.services.CrmNotifierService" /&gt;
+
+                        
+```
+
+Les  beans de la  library-crmclient doivent également être configurés.
+
+            </subsection>
+            <subsection name="Usage">
+Utiliser la méthode  "send" du NotificationService de la library-notifygru.
+            </subsection>
+        </section>
+    </body>
+</document>
+
